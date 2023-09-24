@@ -1,5 +1,3 @@
-### Additional Notes
-
 Add Tailwind to the project
 
 ```bash
