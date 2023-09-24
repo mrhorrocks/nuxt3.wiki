@@ -1,17 +1,25 @@
-[Additional Notes](https://github.com/mrhorrocks/nuxt3/tree/vuestic#additional-notes)
+### Additional Notes
+
 Add Tailwind to the project
 
+```bash
 npm install --save-dev @nuxtjs/tailwindcss
+```
+
 Add a Tailwind Config file
 
+```bash
 # With no styles
 
 npx tailwindcss init  
 
 # Fully populated
 npx tailwindcss init --full
+```
+
 Native CSS nesting is supported.
 
+```bash
 # @/assets/css/global.css 
 
 footer {
@@ -22,8 +30,11 @@ footer {
         background: green;
     }
 }
+```
+
 SCSS can be used in this project.
 
+```bash
 <style lang="scss" scoped>
     p {
         background: green;
@@ -32,3 +43,4 @@ SCSS can be used in this project.
         }
     }
 </style>
+```
