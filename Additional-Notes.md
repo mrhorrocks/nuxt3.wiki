@@ -1,3 +1,5 @@
+* Nuxt UI comes with Tailwind, tailwind must be uninstalled to prevent conflicts.
+
 Add Tailwind to the project
 
 ```bash
