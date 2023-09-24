@@ -4,7 +4,7 @@ Add Tailwind to the project
 npm install --save-dev @nuxtjs/tailwindcss
 ```
 
-Add a Tailwind Config file
+Add a Tailwind config file
 
 ```bash
 # With no styles
