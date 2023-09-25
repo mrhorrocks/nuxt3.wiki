@@ -1,4 +1,7 @@
-* Nuxt UI comes with Tailwind, tailwind must be uninstalled to prevent conflicts.
+* Nuxt UI comes with Tailwind, tailwind must be uninstalled to prevent conflicts with Nuxt UI.
+* Loading multiple modules can considerably reduce app performance.
+* Loading multiple modules can cause unexpected behaviour.
+* Use a UI module that covers most use cases
 
 Add Tailwind to the project
 
