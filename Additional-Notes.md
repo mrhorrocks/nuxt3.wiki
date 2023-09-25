@@ -3,13 +3,13 @@
 * Loading multiple modules can cause unexpected behaviour.
 * Use a UI module that covers most use cases
 
-Add Tailwind to the project
+**Add Tailwind to the project**
 
 ```bash
 npm install --save-dev @nuxtjs/tailwindcss
 ```
 
-Add a Tailwind config file
+**Add a Tailwind config file**
 
 ```bash
 # With no styles
