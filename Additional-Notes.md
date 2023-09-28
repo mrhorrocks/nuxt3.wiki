@@ -3,7 +3,7 @@
 * Loading multiple modules can cause unexpected behaviour.
 * Use a UI module that covers most use cases
 
-'npm run generate' creates a static site with empty pages that are populated/hydrated onload. This is due to due to the below config in nuxt.config.ts. If 'ssr: false' is omitted the page will be fully populated with it's content and no hydration will be necessary.
+'npm run generate' creates a static site with empty pages that are populated/hydrated onload. This is due to the below config in nuxt.config.ts. If 'ssr: false' is omitted the page will be fully populated with it's content and no hydration will be necessary.
 
 ```bash
 export default defineNuxtConfig({
