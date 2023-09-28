@@ -3,7 +3,7 @@
 * Loading multiple modules can cause unexpected behaviour.
 * Use a UI module that covers most use cases
 
-'npm run generate' creates a static site in the **dist** folder. Each page has no content until it is requested by the browser. This is due to the below config in nuxt.config.ts. If 'ssr: false' is omitted the page will be fully populated with it's content and no hydration will be take place.
+'npm run generate' creates a static site in the **dist** folder. Each page has no content until it is requested by the browser. This is due to the below configuration in nuxt.config.ts. If 'ssr: false' is omitted the page will be fully populated with it's content and no hydration will be take place.
 
 ```bash
 export default defineNuxtConfig({
